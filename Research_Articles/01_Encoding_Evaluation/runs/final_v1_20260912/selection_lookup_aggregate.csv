@@ -1,0 +1,4 @@
+comparator,equal_condition_mean_difference,cluster_bootstrap_95_low,cluster_bootstrap_95_high,analysis_role
+block_cma,-0.019174864876657826,-0.020398799071317922,-0.0179307230937691,descriptive_validation
+lex_cma,-0.018643824298024077,-0.020094817136711296,-0.017223168285141664,descriptive_validation
+key_cma,0.003171663051652155,0.002447915095367188,0.003934942237445767,descriptive_validation

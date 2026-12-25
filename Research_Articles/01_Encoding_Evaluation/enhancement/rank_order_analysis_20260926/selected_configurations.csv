@@ -1,0 +1,13 @@
+method,optimizer,encoding,configuration,mean_final_objective,parameter_value
+block_cma,cma,block,3,0.23137203528943828,0.15
+block_de,de,block,0,0.23238054748219938,0.2
+block_pso,pso,block,2,0.2315913668340269,4.2
+key_cma,cma,key,4,0.21308680690390058,0.3
+key_de,de,key,2,0.20850490733684665,0.6
+key_pso,pso,key,2,0.21279686788976301,4.2
+lex_cma,cma,lex,1,0.23618470281226125,0.01
+lex_de,de,lex,1,0.24197131211812517,0.4
+lex_pso,pso,lex,2,0.22639766171821576,4.2
+scramble_cma,cma,scramble,4,0.25235816852617576,0.3
+scramble_de,de,scramble,0,0.2483522764145094,0.2
+scramble_pso,pso,scramble,3,0.24583747668588155,4.4

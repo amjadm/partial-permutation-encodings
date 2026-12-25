@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version of the research data and code."
+title: "Data and code for How rank and random-key encodings affect the selection and ordering of objects"
+type: dataset
+authors:
+  - family-names: AbuHassan
+    given-names: Amjad
+    affiliation: An-Najah National University
+version: "1.0.0"
+url: "https://github.com/amjadm/partial-permutation-encodings/tree/v1.0.0"

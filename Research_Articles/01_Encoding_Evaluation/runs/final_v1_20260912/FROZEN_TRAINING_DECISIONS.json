@@ -1,0 +1,477 @@
+{
+  "conditions": [
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0,
+            "0.001": 0.03837193299815796,
+            "0.01": 0.0,
+            "0.05": 0.0,
+            "0.25": 0.0
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0,
+            "0.001": 0.029137248886351115,
+            "0.01": 0.019037376147579624,
+            "0.05": 0.03837193299815796,
+            "0.25": 0.0
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0,
+            "0.001": 0.0,
+            "0.01": 0.023966825387058938,
+            "0.05": 0.0,
+            "0.25": 0.0
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0
+        }
+      },
+      "family": "path",
+      "k": 2,
+      "n": 8,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0464043741294955,
+            "0.001": 0.05620346169655167,
+            "0.01": 0.04427177492038159,
+            "0.05": 0.0034207160916190082,
+            "0.25": 0.002236106179156226
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.002236106179156226
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.041875991232920365,
+            "0.001": 0.02960241456403541,
+            "0.01": 0.06651456140241557,
+            "0.05": 0.04723027456014893,
+            "0.25": 0.010672749181310781
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.010672749181310781
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.06477781454132292,
+            "0.001": 0.004447439506539599,
+            "0.01": 0.01678133319755945,
+            "0.05": 0.016154831086976733,
+            "0.25": 0.029014658987055054
+          },
+          "selected_sigma": 0.001,
+          "selected_sigma_mean_absolute_gap": 0.004447439506539599
+        }
+      },
+      "family": "path",
+      "k": 4,
+      "n": 8,
+      "selected_encoding": "block_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.029046628593726295,
+            "0.001": 0.03369921837677173,
+            "0.01": 0.019905219145327807,
+            "0.05": 0.03474188767017053,
+            "0.25": 0.0338110753036633
+          },
+          "selected_sigma": 0.01,
+          "selected_sigma_mean_absolute_gap": 0.019905219145327807
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.05512321234401571,
+            "0.001": 0.05338948724381458,
+            "0.01": 0.05513169949231771,
+            "0.05": 0.038623398529406036,
+            "0.25": 0.010247840471167557
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.010247840471167557
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.028814824860281904,
+            "0.001": 0.03224608876389372,
+            "0.01": 0.015787577483036164,
+            "0.05": 0.018345545193942964,
+            "0.25": 0.02524893811173201
+          },
+          "selected_sigma": 0.01,
+          "selected_sigma_mean_absolute_gap": 0.015787577483036164
+        }
+      },
+      "family": "path",
+      "k": 8,
+      "n": 8,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0457678420660775,
+            "0.001": 0.030032510945264212,
+            "0.01": 0.03908504340892122,
+            "0.05": 0.028342079635616656,
+            "0.25": 0.019452015847293204
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.019452015847293204
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.03922261111938691,
+            "0.001": 0.08165395401158414,
+            "0.01": 0.08936174605269984,
+            "0.05": 0.030195200683821255,
+            "0.25": 0.01278433279703109
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.01278433279703109
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.06950270984824126,
+            "0.001": 0.06738822049506168,
+            "0.01": 0.02812275240645229,
+            "0.05": 0.043911097806037594,
+            "0.25": 0.04501440374271398
+          },
+          "selected_sigma": 0.01,
+          "selected_sigma_mean_absolute_gap": 0.02812275240645229
+        }
+      },
+      "family": "path",
+      "k": 3,
+      "n": 12,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.0834496638673213,
+            "0.001": 0.07524174584282083,
+            "0.01": 0.07122785108278055,
+            "0.05": 0.07202653940601161,
+            "0.25": 0.05764103606507888
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.05764103606507888
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.11634540763518796,
+            "0.001": 0.11044256021408591,
+            "0.01": 0.12489596735178024,
+            "0.05": 0.09848343311994902,
+            "0.25": 0.029018465225665584
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.029018465225665584
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.09764248960125599,
+            "0.001": 0.0766822462935787,
+            "0.01": 0.07004941981669713,
+            "0.05": 0.05779455119069965,
+            "0.25": 0.0696311615874029
+          },
+          "selected_sigma": 0.05,
+          "selected_sigma_mean_absolute_gap": 0.05779455119069965
+        }
+      },
+      "family": "path",
+      "k": 6,
+      "n": 12,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.06024198774997824,
+            "0.001": 0.0717304986077226,
+            "0.01": 0.06548538567079203,
+            "0.05": 0.06983124598894921,
+            "0.25": 0.07196001909174303
+          },
+          "selected_sigma": 0.0001,
+          "selected_sigma_mean_absolute_gap": 0.06024198774997824
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.10247806943504686,
+            "0.001": 0.10396537209933128,
+            "0.01": 0.10065268072004889,
+            "0.05": 0.07045570760676936,
+            "0.25": 0.04980184820332907
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.04980184820332907
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.07701662298535542,
+            "0.001": 0.048949234636762456,
+            "0.01": 0.06134227254374951,
+            "0.05": 0.05815945259888024,
+            "0.25": 0.0640445470669655
+          },
+          "selected_sigma": 0.001,
+          "selected_sigma_mean_absolute_gap": 0.048949234636762456
+        }
+      },
+      "family": "path",
+      "k": 12,
+      "n": 12,
+      "selected_encoding": "lex_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.025311359209665735,
+            "0.001": 0.010366948032970433,
+            "0.01": 0.017137399994711963,
+            "0.05": 0.012148878986271143,
+            "0.25": 0.0017900894944575807
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0017900894944575807
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.02436465398769521,
+            "0.001": 0.030019337865042836,
+            "0.01": 0.03510666436120553,
+            "0.05": 0.04394993369247043,
+            "0.25": 0.0
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.02147617065352874,
+            "0.001": 0.01381494196833475,
+            "0.01": 0.008568699997355982,
+            "0.05": 0.004763299353448099,
+            "0.25": 8.15854115687048e-06
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 8.15854115687048e-06
+        }
+      },
+      "family": "ktsp",
+      "k": 3,
+      "n": 12,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.07205833557040747,
+            "0.001": 0.040045564791118246,
+            "0.01": 0.045249302615802664,
+            "0.05": 0.019762619109865605,
+            "0.25": 0.010266020798146078
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.010266020798146078
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.054867220299624424,
+            "0.001": 0.07100704215402151,
+            "0.01": 0.07846304096730834,
+            "0.05": 0.03799049809372115,
+            "0.25": 0.01128499401107249
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.01128499401107249
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.04616116425026719,
+            "0.001": 0.04233725764361929,
+            "0.01": 0.03220891493731213,
+            "0.05": 0.017863260092267193,
+            "0.25": 0.01743435372439834
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.01743435372439834
+        }
+      },
+      "family": "ktsp",
+      "k": 6,
+      "n": 12,
+      "selected_encoding": "block_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.05295521745996184,
+            "0.001": 0.06096621105844622,
+            "0.01": 0.05358873287227667,
+            "0.05": 0.05870798479455422,
+            "0.25": 0.044336679726762133
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.044336679726762133
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.08385731252405994,
+            "0.001": 0.07840461681681027,
+            "0.01": 0.0775291539072398,
+            "0.05": 0.06873119089787302,
+            "0.25": 0.01136067294223711
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.01136067294223711
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.06547471833694887,
+            "0.001": 0.04491710493417639,
+            "0.01": 0.03670967607462364,
+            "0.05": 0.04239069603215687,
+            "0.25": 0.06021589004582677
+          },
+          "selected_sigma": 0.01,
+          "selected_sigma_mean_absolute_gap": 0.03670967607462364
+        }
+      },
+      "family": "ktsp",
+      "k": 12,
+      "n": 12,
+      "selected_encoding": "key_cma"
+    },
+    {
+      "encoding_tie_priority": [
+        "key_cma",
+        "lex_cma",
+        "block_cma"
+      ],
+      "encodings": {
+        "block_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.17424242424242425,
+            "0.001": 0.16666666666666666,
+            "0.01": 0.14015151515151514,
+            "0.05": 0.17045454545454547,
+            "0.25": 0.125
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.125
+        },
+        "key_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.24621212121212122,
+            "0.001": 0.22348484848484848,
+            "0.01": 0.10606060606060606,
+            "0.05": 0.003787878787878788,
+            "0.25": 0.0
+          },
+          "selected_sigma": 0.25,
+          "selected_sigma_mean_absolute_gap": 0.0
+        },
+        "lex_cma": {
+          "mean_absolute_gap_by_sigma": {
+            "0.0001": 0.19318181818181818,
+            "0.001": 0.14772727272727273,
+            "0.01": 0.0946969696969697,
+            "0.05": 0.14772727272727273,
+            "0.25": 0.12121212121212122
+          },
+          "selected_sigma": 0.01,
+          "selected_sigma_mean_absolute_gap": 0.0946969696969697
+        }
+      },
+      "family": "order",
+      "k": 12,
+      "n": 12,
+      "selected_encoding": "key_cma"
+    }
+  ],
+  "encoding_tie_rule": "within 1e-12 prefer keys, then lex, then block",
+  "protocol": "FINAL_V1.md",
+  "protocol_sha256": "00f523145450994ecc2fa1816a86183a748f2c70677a7292deb6b5ab115f63da",
+  "selection_metric": "mean absolute normalized gap",
+  "sigma_tie_rule": "within 1e-12 choose largest",
+  "training_instance_ids": [
+    10,
+    11
+  ],
+  "training_seeds": [
+    0,
+    1
+  ]
+}

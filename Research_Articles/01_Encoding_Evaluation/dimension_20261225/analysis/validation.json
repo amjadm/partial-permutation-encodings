@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-25T12:25:13.414939+00:00",
+  "errors": [],
+  "valid": true,
+  "run_count": 2880,
+  "trace_count": 17280,
+  "expected_calls": 14400000,
+  "observed_calls": 14400000,
+  "initial_groups": 64,
+  "final_rescores": 2880,
+  "checkpoint_rescores": 17280,
+  "stored_maps_checked": 64
+}

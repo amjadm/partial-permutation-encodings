@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "errors": [],
+  "contrasts_recomputed": 27,
+  "sign_assignments_per_contrast": 65536,
+  "holm_family_size": 27,
+  "method": "independent bitwise sign enumeration and separate Holm step"
+}

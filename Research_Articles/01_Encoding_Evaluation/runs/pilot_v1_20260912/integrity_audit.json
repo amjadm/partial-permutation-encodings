@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "tuning_rows_432": true,
+    "pilot_rows_2430": true,
+    "all_pilot_calls_1000": true,
+    "all_tuning_calls_512": true,
+    "no_failure_status": true,
+    "attempts_equal_calls_plus_rejections_pilot": true,
+    "attempts_equal_calls_plus_rejections_tuning": true,
+    "all_trace_points_present": true,
+    "no_float_changed_initial_candidate": true,
+    "initial_tuple_coupled_across_methods_and_labels": true,
+    "all_five_methods_in_each_coupling_group": true
+  },
+  "all_checks_passed": true,
+  "pilot_failure_count": 0,
+  "tuning_failure_count": 0,
+  "pilot_total_rejected_draws": 1317275,
+  "pilot_total_restarts": 22215,
+  "tuning_total_rejected_draws": 126979,
+  "tuning_total_restarts": 3546,
+  "restart_reason_event_counts": {
+    "tolflatfitness": 3343,
+    "tolfun": 21314,
+    "tolfunhist": 1460
+  },
+  "gate_threshold_conditions": 8,
+  "diagnostic_pair_count": 67500,
+  "diagnostic_decode_failure_count": 0,
+  "exact_adjacency_record_count": 9925,
+  "numerical_condition_count": 21,
+  "numeric_endpoint_out_of_range_conditions": 4,
+  "numeric_endpoint_overflow_conditions": 2
+}

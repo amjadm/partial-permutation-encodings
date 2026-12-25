@@ -1,0 +1,197 @@
+{
+  "budget": 1000,
+  "candidate_sigmas": [
+    0.001,
+    0.01,
+    0.05,
+    0.15,
+    0.3
+  ],
+  "conditions": [
+    [
+      12,
+      6
+    ],
+    [
+      50,
+      25
+    ],
+    [
+      100,
+      50
+    ]
+  ],
+  "data_source_manifest_sha256": "2c5aa9a3a3c391f4233f025e4ac2877674a41958b68f3cc31b7b5ac2abb17a06",
+  "execution_code_manifest_sha256": "57b76ff60d93fef0815416413876a48119be5cd0ec96b63445d75bd23f1441dd",
+  "instance_ids": [
+    1000,
+    1001,
+    1002
+  ],
+  "population_size": 40,
+  "protocol_sha256": "d27b03dced885d488cf346f5b6503c05d8d0e3bd97c7422375261dc533624907",
+  "score_table": [
+    {
+      "condition_means": [
+        0.30304485202165443,
+        0.3595841239083049,
+        0.4203307786492824
+      ],
+      "encoding": "block",
+      "equal_condition_mean_objective": 0.3609865848597473,
+      "sigma0": 0.001
+    },
+    {
+      "condition_means": [
+        0.2775507548415907,
+        0.3700062105454683,
+        0.4177382321601674
+      ],
+      "encoding": "block",
+      "equal_condition_mean_objective": 0.3550983991824088,
+      "sigma0": 0.01
+    },
+    {
+      "condition_means": [
+        0.26080106485454135,
+        0.36234939107038605,
+        0.41370622763304493
+      ],
+      "encoding": "block",
+      "equal_condition_mean_objective": 0.34561889451932415,
+      "sigma0": 0.05
+    },
+    {
+      "condition_means": [
+        0.26227050037718036,
+        0.36598806978895904,
+        0.4176653593114534
+      ],
+      "encoding": "block",
+      "equal_condition_mean_objective": 0.3486413098258643,
+      "sigma0": 0.15
+    },
+    {
+      "condition_means": [
+        0.2554751277119673,
+        0.37143491072390494,
+        0.40454849016348726
+      ],
+      "encoding": "block",
+      "equal_condition_mean_objective": 0.34381950953311985,
+      "sigma0": 0.3
+    },
+    {
+      "condition_means": [
+        0.2777791572483967,
+        0.3648968224346338,
+        0.415258382046638
+      ],
+      "encoding": "lex",
+      "equal_condition_mean_objective": 0.3526447872432228,
+      "sigma0": 0.001
+    },
+    {
+      "condition_means": [
+        0.24831722371741557,
+        0.3616580482598632,
+        0.4123680817075628
+      ],
+      "encoding": "lex",
+      "equal_condition_mean_objective": 0.3407811178949472,
+      "sigma0": 0.01
+    },
+    {
+      "condition_means": [
+        0.25089727070515605,
+        0.36630946682871207,
+        0.4133486650772607
+      ],
+      "encoding": "lex",
+      "equal_condition_mean_objective": 0.3435184675370429,
+      "sigma0": 0.05
+    },
+    {
+      "condition_means": [
+        0.2778688504442616,
+        0.36870812374514345,
+        0.418411207995323
+      ],
+      "encoding": "lex",
+      "equal_condition_mean_objective": 0.3549960607282427,
+      "sigma0": 0.15
+    },
+    {
+      "condition_means": [
+        0.25871218005752533,
+        0.3697188616110127,
+        0.4114802645367475
+      ],
+      "encoding": "lex",
+      "equal_condition_mean_objective": 0.3466371020684285,
+      "sigma0": 0.3
+    },
+    {
+      "condition_means": [
+        0.3542693809445243,
+        0.42156040198430905,
+        0.44202991377611317
+      ],
+      "encoding": "key",
+      "equal_condition_mean_objective": 0.4059532322349822,
+      "sigma0": 0.001
+    },
+    {
+      "condition_means": [
+        0.36499623507137735,
+        0.3765784186122385,
+        0.41170019321583173
+      ],
+      "encoding": "key",
+      "equal_condition_mean_objective": 0.38442494896648255,
+      "sigma0": 0.01
+    },
+    {
+      "condition_means": [
+        0.3126865111206804,
+        0.3774319172132929,
+        0.4218112840148753
+      ],
+      "encoding": "key",
+      "equal_condition_mean_objective": 0.3706432374496162,
+      "sigma0": 0.05
+    },
+    {
+      "condition_means": [
+        0.24760681253616687,
+        0.3416771481419627,
+        0.39640828596483507
+      ],
+      "encoding": "key",
+      "equal_condition_mean_objective": 0.3285640822143216,
+      "sigma0": 0.15
+    },
+    {
+      "condition_means": [
+        0.2247322200939326,
+        0.3229650588123415,
+        0.38280513653980136
+      ],
+      "encoding": "key",
+      "equal_condition_mean_objective": 0.3101674718153585,
+      "sigma0": 0.3
+    }
+  ],
+  "seeds": [
+    100,
+    101
+  ],
+  "selected_sigma": {
+    "block": 0.3,
+    "key": 0.3,
+    "lex": 0.01
+  },
+  "selection_metric": "equal-condition mean final normalized path objective",
+  "status": "frozen before held-out v2 generation/evaluation",
+  "tie_rule": "within 1e-12 of minimum choose largest sigma"
+}

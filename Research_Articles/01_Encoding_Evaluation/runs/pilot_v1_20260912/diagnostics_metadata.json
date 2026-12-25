@@ -1,0 +1,9 @@
+{
+  "perturbation_pair_count": 67500,
+  "exact_adjacency_record_count": 9925,
+  "numerical_condition_count": 21,
+  "numerical_sample_count": 20976,
+  "perturbation_pairs_per_condition": 500,
+  "exact_uniform_adjacent_per_condition": 500,
+  "instance_id_for_objective_change": 100
+}

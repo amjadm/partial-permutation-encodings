@@ -1,0 +1,997 @@
+{
+  "candidates": {
+    "cma": [
+      0.001,
+      0.01,
+      0.05,
+      0.15,
+      0.3
+    ],
+    "de": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "pso": [
+      4.05,
+      4.1,
+      4.2,
+      4.4,
+      5.0
+    ]
+  },
+  "execution_code_manifest_sha256": "3c2bb41a33e6d2cc2a4eadbace381733042dafebc70d6b1aee2c196dbfb7b495",
+  "protocol_sha256": "4c82af4f76032f1de2a3df8f321128534cdf2ed06d3003c65a61821f0fe3ef1e",
+  "scores": [
+    {
+      "configuration": 0,
+      "encoding": "block",
+      "instance_means": [
+        0.28334623876632,
+        0.24110653036021426,
+        0.28749920102776255,
+        0.20067167719684212,
+        0.3068306705191923,
+        0.268131364091094
+      ],
+      "mean_final_objective": 0.26459761366023754,
+      "optimizer": "cma",
+      "parameter_value": 0.001
+    },
+    {
+      "configuration": 1,
+      "encoding": "block",
+      "instance_means": [
+        0.2836859894854124,
+        0.22654697694825357,
+        0.2842214767207735,
+        0.1887897714183202,
+        0.31246904945029175,
+        0.22399117061628107
+      ],
+      "mean_final_objective": 0.25328407243988876,
+      "optimizer": "cma",
+      "parameter_value": 0.01
+    },
+    {
+      "configuration": 2,
+      "encoding": "block",
+      "instance_means": [
+        0.25842303359571545,
+        0.21795650463790128,
+        0.27174272388063536,
+        0.16467630924560997,
+        0.27047797398126416,
+        0.21253989212297345
+      ],
+      "mean_final_objective": 0.2326360729106833,
+      "optimizer": "cma",
+      "parameter_value": 0.05
+    },
+    {
+      "configuration": 3,
+      "encoding": "block",
+      "instance_means": [
+        0.2726726956284075,
+        0.21988831707439024,
+        0.2693653917078954,
+        0.15903454683101612,
+        0.27301808663378796,
+        0.19425317386113247
+      ],
+      "mean_final_objective": 0.23137203528943828,
+      "optimizer": "cma",
+      "parameter_value": 0.15
+    },
+    {
+      "configuration": 4,
+      "encoding": "block",
+      "instance_means": [
+        0.2784765396781916,
+        0.21071436046321304,
+        0.2630215464741671,
+        0.15107046397904025,
+        0.2772904196512225,
+        0.21030777848649884
+      ],
+      "mean_final_objective": 0.23181351812205556,
+      "optimizer": "cma",
+      "parameter_value": 0.3
+    },
+    {
+      "configuration": 0,
+      "encoding": "lex",
+      "instance_means": [
+        0.28661092674230276,
+        0.2676169846473461,
+        0.2992002960024178,
+        0.17396445026131277,
+        0.27743510504009183,
+        0.22662743404192923
+      ],
+      "mean_final_objective": 0.2552425327892334,
+      "optimizer": "cma",
+      "parameter_value": 0.001
+    },
+    {
+      "configuration": 1,
+      "encoding": "lex",
+      "instance_means": [
+        0.2684192069855294,
+        0.21941454316700226,
+        0.26737987973882854,
+        0.15756238145354515,
+        0.27656632878280735,
+        0.22776587674585488
+      ],
+      "mean_final_objective": 0.23618470281226125,
+      "optimizer": "cma",
+      "parameter_value": 0.01
+    },
+    {
+      "configuration": 2,
+      "encoding": "lex",
+      "instance_means": [
+        0.28080445687601213,
+        0.20896727318962824,
+        0.2743959372846681,
+        0.1766660303691927,
+        0.27372866389669914,
+        0.23488397767745428
+      ],
+      "mean_final_objective": 0.24157438988227575,
+      "optimizer": "cma",
+      "parameter_value": 0.05
+    },
+    {
+      "configuration": 3,
+      "encoding": "lex",
+      "instance_means": [
+        0.2838238583274253,
+        0.2222410148901178,
+        0.26530708767913497,
+        0.1762039494725384,
+        0.27753243512007786,
+        0.23409020347943954
+      ],
+      "mean_final_objective": 0.24319975816145564,
+      "optimizer": "cma",
+      "parameter_value": 0.15
+    },
+    {
+      "configuration": 4,
+      "encoding": "lex",
+      "instance_means": [
+        0.2750285819331425,
+        0.23172704085514576,
+        0.2639537470351858,
+        0.14521939775579426,
+        0.29075604487574686,
+        0.22856760735622958
+      ],
+      "mean_final_objective": 0.23920873663520745,
+      "optimizer": "cma",
+      "parameter_value": 0.3
+    },
+    {
+      "configuration": 0,
+      "encoding": "key",
+      "instance_means": [
+        0.38430137248005886,
+        0.3104503378385692,
+        0.3561246403185878,
+        0.2597665727246115,
+        0.35286855592391037,
+        0.3000167561042922
+      ],
+      "mean_final_objective": 0.3272547058983383,
+      "optimizer": "cma",
+      "parameter_value": 0.001
+    },
+    {
+      "configuration": 1,
+      "encoding": "key",
+      "instance_means": [
+        0.3203454015780777,
+        0.275116524485497,
+        0.3347125889795615,
+        0.22335056010376508,
+        0.3134747162870675,
+        0.2960936246286692
+      ],
+      "mean_final_objective": 0.29384890267710634,
+      "optimizer": "cma",
+      "parameter_value": 0.01
+    },
+    {
+      "configuration": 2,
+      "encoding": "key",
+      "instance_means": [
+        0.30863613166086895,
+        0.2393436409487616,
+        0.28803287563019836,
+        0.21373317530497202,
+        0.30073068433845046,
+        0.21475774947968188
+      ],
+      "mean_final_objective": 0.2608723762271556,
+      "optimizer": "cma",
+      "parameter_value": 0.05
+    },
+    {
+      "configuration": 3,
+      "encoding": "key",
+      "instance_means": [
+        0.2447055925893534,
+        0.19657558096389557,
+        0.25739850888206667,
+        0.15255431630803742,
+        0.26567020531471036,
+        0.19116427527049407
+      ],
+      "mean_final_objective": 0.21801141322142625,
+      "optimizer": "cma",
+      "parameter_value": 0.15
+    },
+    {
+      "configuration": 4,
+      "encoding": "key",
+      "instance_means": [
+        0.24538923358043832,
+        0.19893714469333326,
+        0.2519913972751697,
+        0.12417443937385657,
+        0.26458246595140517,
+        0.19344616054920036
+      ],
+      "mean_final_objective": 0.21308680690390058,
+      "optimizer": "cma",
+      "parameter_value": 0.3
+    },
+    {
+      "configuration": 0,
+      "encoding": "scramble",
+      "instance_means": [
+        0.29456173315568174,
+        0.24671613255141364,
+        0.2911893536251467,
+        0.19616395798506456,
+        0.2962420941897701,
+        0.24661934968022894
+      ],
+      "mean_final_objective": 0.26191543686455093,
+      "optimizer": "cma",
+      "parameter_value": 0.001
+    },
+    {
+      "configuration": 1,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2897222315540653,
+        0.24351096344936687,
+        0.275316644656889,
+        0.1939996482453712,
+        0.28203099742092935,
+        0.24800453893136618
+      ],
+      "mean_final_objective": 0.2554308373763313,
+      "optimizer": "cma",
+      "parameter_value": 0.01
+    },
+    {
+      "configuration": 2,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2940232609660096,
+        0.24706133455468993,
+        0.2868372555471525,
+        0.1947528253574814,
+        0.2837988907338925,
+        0.2477736931201376
+      ],
+      "mean_final_objective": 0.25904121004656055,
+      "optimizer": "cma",
+      "parameter_value": 0.05
+    },
+    {
+      "configuration": 3,
+      "encoding": "scramble",
+      "instance_means": [
+        0.30966562898859246,
+        0.24614016559032517,
+        0.288263293501347,
+        0.18166204738483083,
+        0.27726627926568065,
+        0.24944750469131247
+      ],
+      "mean_final_objective": 0.2587408199036814,
+      "optimizer": "cma",
+      "parameter_value": 0.15
+    },
+    {
+      "configuration": 4,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2959869539030275,
+        0.24305231653665807,
+        0.2964021939336797,
+        0.1722814508603041,
+        0.27720847564135503,
+        0.22921762028202985
+      ],
+      "mean_final_objective": 0.25235816852617576,
+      "optimizer": "cma",
+      "parameter_value": 0.3
+    },
+    {
+      "configuration": 0,
+      "encoding": "block",
+      "instance_means": [
+        0.2678284996302515,
+        0.20521424605362795,
+        0.26642566291294023,
+        0.16729532859977866,
+        0.2778325488944671,
+        0.2096869988021309
+      ],
+      "mean_final_objective": 0.23238054748219938,
+      "optimizer": "de",
+      "parameter_value": 0.2
+    },
+    {
+      "configuration": 1,
+      "encoding": "block",
+      "instance_means": [
+        0.2840636435435256,
+        0.22962103325981487,
+        0.27355538795898665,
+        0.14794738620053707,
+        0.2822245137489013,
+        0.2206636645976784
+      ],
+      "mean_final_objective": 0.239679271551574,
+      "optimizer": "de",
+      "parameter_value": 0.4
+    },
+    {
+      "configuration": 2,
+      "encoding": "block",
+      "instance_means": [
+        0.2760760156304575,
+        0.22677076636786753,
+        0.2724916652755783,
+        0.1774913373060527,
+        0.28054200999590806,
+        0.23807830321798604
+      ],
+      "mean_final_objective": 0.24524168296564172,
+      "optimizer": "de",
+      "parameter_value": 0.6
+    },
+    {
+      "configuration": 3,
+      "encoding": "block",
+      "instance_means": [
+        0.2741029781457002,
+        0.21700086620823048,
+        0.28056578342263205,
+        0.17521835853264542,
+        0.2823026942468143,
+        0.22287596523665132
+      ],
+      "mean_final_objective": 0.2420111076321123,
+      "optimizer": "de",
+      "parameter_value": 0.8
+    },
+    {
+      "configuration": 4,
+      "encoding": "block",
+      "instance_means": [
+        0.2810035695824497,
+        0.22398038352195893,
+        0.2722969731965572,
+        0.1651344264788718,
+        0.2759521686376593,
+        0.22187970115139513
+      ],
+      "mean_final_objective": 0.240041203761482,
+      "optimizer": "de",
+      "parameter_value": 1.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "lex",
+      "instance_means": [
+        0.2802900395024436,
+        0.22559072894761645,
+        0.2688383665036192,
+        0.1741201443476592,
+        0.28022781434515265,
+        0.2347791755823132
+      ],
+      "mean_final_objective": 0.24397437820480072,
+      "optimizer": "de",
+      "parameter_value": 0.2
+    },
+    {
+      "configuration": 1,
+      "encoding": "lex",
+      "instance_means": [
+        0.2773415426904295,
+        0.22479770748334912,
+        0.276177925114564,
+        0.16965337107854403,
+        0.27453964963137684,
+        0.2293176767104875
+      ],
+      "mean_final_objective": 0.24197131211812517,
+      "optimizer": "de",
+      "parameter_value": 0.4
+    },
+    {
+      "configuration": 2,
+      "encoding": "lex",
+      "instance_means": [
+        0.2881773118434449,
+        0.23498244461965764,
+        0.2794878641309942,
+        0.17285045288530929,
+        0.2796525396319171,
+        0.21511599030993667
+      ],
+      "mean_final_objective": 0.24504443390354327,
+      "optimizer": "de",
+      "parameter_value": 0.6
+    },
+    {
+      "configuration": 3,
+      "encoding": "lex",
+      "instance_means": [
+        0.2856442858574259,
+        0.23881100127197877,
+        0.2867085782647642,
+        0.19584998427332237,
+        0.2800735080699211,
+        0.22932196769521065
+      ],
+      "mean_final_objective": 0.25273488757210383,
+      "optimizer": "de",
+      "parameter_value": 0.8
+    },
+    {
+      "configuration": 4,
+      "encoding": "lex",
+      "instance_means": [
+        0.28744326887523874,
+        0.23898369183310506,
+        0.2743541729393568,
+        0.16275677494552454,
+        0.2821593913429899,
+        0.2200948950723992
+      ],
+      "mean_final_objective": 0.24429869916810235,
+      "optimizer": "de",
+      "parameter_value": 1.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "key",
+      "instance_means": [
+        0.26671997028957806,
+        0.21576782125339833,
+        0.25116898759160056,
+        0.14103159140368618,
+        0.2812133813553553,
+        0.2084932246701822
+      ],
+      "mean_final_objective": 0.22739916276063343,
+      "optimizer": "de",
+      "parameter_value": 0.2
+    },
+    {
+      "configuration": 1,
+      "encoding": "key",
+      "instance_means": [
+        0.2521961113649069,
+        0.19893714469333326,
+        0.2578290156257678,
+        0.13191441525989564,
+        0.2692186782971127,
+        0.20422867822770008
+      ],
+      "mean_final_objective": 0.21905400724478608,
+      "optimizer": "de",
+      "parameter_value": 0.4
+    },
+    {
+      "configuration": 2,
+      "encoding": "key",
+      "instance_means": [
+        0.23284545938464127,
+        0.19995433621978684,
+        0.25435082547735316,
+        0.125736193459679,
+        0.2610140968186749,
+        0.17712853266094455
+      ],
+      "mean_final_objective": 0.20850490733684665,
+      "optimizer": "de",
+      "parameter_value": 0.6
+    },
+    {
+      "configuration": 3,
+      "encoding": "key",
+      "instance_means": [
+        0.2630363095316246,
+        0.19421401723445786,
+        0.25235247995880433,
+        0.12621398424124886,
+        0.2711019325000395,
+        0.17712853266094455
+      ],
+      "mean_final_objective": 0.21400787602118662,
+      "optimizer": "de",
+      "parameter_value": 0.8
+    },
+    {
+      "configuration": 4,
+      "encoding": "key",
+      "instance_means": [
+        0.25878701946521093,
+        0.20837735584117512,
+        0.2477072209977098,
+        0.15360388824685728,
+        0.26032850913620215,
+        0.2097927738251026
+      ],
+      "mean_final_objective": 0.22309946125204302,
+      "optimizer": "de",
+      "parameter_value": 1.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2723340798188154,
+        0.24264394905110778,
+        0.2738861769382747,
+        0.1768057704333911,
+        0.28818580518726217,
+        0.23625787705820525
+      ],
+      "mean_final_objective": 0.2483522764145094,
+      "optimizer": "de",
+      "parameter_value": 0.2
+    },
+    {
+      "configuration": 1,
+      "encoding": "scramble",
+      "instance_means": [
+        0.29574137531837313,
+        0.23502160128406224,
+        0.27790804717841255,
+        0.19060917792046664,
+        0.28291886942373246,
+        0.23376211679406578
+      ],
+      "mean_final_objective": 0.2526601979865188,
+      "optimizer": "de",
+      "parameter_value": 0.4
+    },
+    {
+      "configuration": 2,
+      "encoding": "scramble",
+      "instance_means": [
+        0.280134550161196,
+        0.23840343324536317,
+        0.2915071725038381,
+        0.1828682474557649,
+        0.2753501336788877,
+        0.2377726413833002
+      ],
+      "mean_final_objective": 0.25100602973805836,
+      "optimizer": "de",
+      "parameter_value": 0.6
+    },
+    {
+      "configuration": 3,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2799522110486032,
+        0.2253538603121906,
+        0.2799350712063136,
+        0.18826551003708736,
+        0.28361397443049,
+        0.23884279899413394
+      ],
+      "mean_final_objective": 0.24932723767146978,
+      "optimizer": "de",
+      "parameter_value": 0.8
+    },
+    {
+      "configuration": 4,
+      "encoding": "scramble",
+      "instance_means": [
+        0.29836872846282114,
+        0.2306450055353874,
+        0.28320956852871365,
+        0.1827204130500333,
+        0.2877955459786126,
+        0.23807901316130065
+      ],
+      "mean_final_objective": 0.2534697124528114,
+      "optimizer": "de",
+      "parameter_value": 1.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "block",
+      "instance_means": [
+        0.27369119168607764,
+        0.2246884669959215,
+        0.25392598690494594,
+        0.1652600270971066,
+        0.27037582702108726,
+        0.22065175447421545
+      ],
+      "mean_final_objective": 0.23476554236322575,
+      "optimizer": "pso",
+      "parameter_value": 4.05
+    },
+    {
+      "configuration": 1,
+      "encoding": "block",
+      "instance_means": [
+        0.30082552280773006,
+        0.2071214712490205,
+        0.26040665892436266,
+        0.16150871419661253,
+        0.278524153570439,
+        0.19403135166785535
+      ],
+      "mean_final_objective": 0.23373631206933668,
+      "optimizer": "pso",
+      "parameter_value": 4.1
+    },
+    {
+      "configuration": 2,
+      "encoding": "block",
+      "instance_means": [
+        0.25990875430793614,
+        0.2198078774593556,
+        0.2688453531789439,
+        0.1472846896977853,
+        0.2701165930182104,
+        0.22358493334192997
+      ],
+      "mean_final_objective": 0.2315913668340269,
+      "optimizer": "pso",
+      "parameter_value": 4.2
+    },
+    {
+      "configuration": 3,
+      "encoding": "block",
+      "instance_means": [
+        0.26506613014950353,
+        0.20948696315793072,
+        0.2570835308358443,
+        0.16816571322075882,
+        0.28543512927836945,
+        0.21952533523555284
+      ],
+      "mean_final_objective": 0.23412713364632662,
+      "optimizer": "pso",
+      "parameter_value": 4.4
+    },
+    {
+      "configuration": 4,
+      "encoding": "block",
+      "instance_means": [
+        0.2841299132878502,
+        0.22563346286146327,
+        0.26658297260103775,
+        0.17686102467836498,
+        0.287579987717031,
+        0.22180298458560763
+      ],
+      "mean_final_objective": 0.24376505762189246,
+      "optimizer": "pso",
+      "parameter_value": 5.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "lex",
+      "instance_means": [
+        0.26621041203273604,
+        0.2346737736181563,
+        0.286122882023857,
+        0.164816294804679,
+        0.2799353831136491,
+        0.2255448562119665
+      ],
+      "mean_final_objective": 0.24288393363417396,
+      "optimizer": "pso",
+      "parameter_value": 4.05
+    },
+    {
+      "configuration": 1,
+      "encoding": "lex",
+      "instance_means": [
+        0.28005925052091946,
+        0.21999464929817036,
+        0.28176424427459396,
+        0.15756475372438652,
+        0.2741681213661049,
+        0.21068846319324566
+      ],
+      "mean_final_objective": 0.2373732470629035,
+      "optimizer": "pso",
+      "parameter_value": 4.1
+    },
+    {
+      "configuration": 2,
+      "encoding": "lex",
+      "instance_means": [
+        0.2660533231881082,
+        0.19759277249034912,
+        0.27400720772325193,
+        0.14309738059481314,
+        0.2710532972748293,
+        0.2065819890379431
+      ],
+      "mean_final_objective": 0.22639766171821576,
+      "optimizer": "pso",
+      "parameter_value": 4.2
+    },
+    {
+      "configuration": 3,
+      "encoding": "lex",
+      "instance_means": [
+        0.2750610403261645,
+        0.22292374612630397,
+        0.2592059120782282,
+        0.1459245828224488,
+        0.2761607382141082,
+        0.22434693635616454
+      ],
+      "mean_final_objective": 0.2339371593205697,
+      "optimizer": "pso",
+      "parameter_value": 4.4
+    },
+    {
+      "configuration": 4,
+      "encoding": "lex",
+      "instance_means": [
+        0.2714997312533232,
+        0.21157930562787255,
+        0.281946120370754,
+        0.18479327324103711,
+        0.2770508666399197,
+        0.22427214763520684
+      ],
+      "mean_final_objective": 0.24185690746135222,
+      "optimizer": "pso",
+      "parameter_value": 5.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "key",
+      "instance_means": [
+        0.2753521033842639,
+        0.2015059358965181,
+        0.25828211059801504,
+        0.13400725085119844,
+        0.24871742277942274,
+        0.20362785913278678
+      ],
+      "mean_final_objective": 0.22024878044036747,
+      "optimizer": "pso",
+      "parameter_value": 4.05
+    },
+    {
+      "configuration": 1,
+      "encoding": "key",
+      "instance_means": [
+        0.2387851885698676,
+        0.19689365305676923,
+        0.24893355540378112,
+        0.13073230564242785,
+        0.2715393071760894,
+        0.19211913265028527
+      ],
+      "mean_final_objective": 0.21316719041653676,
+      "optimizer": "pso",
+      "parameter_value": 4.1
+    },
+    {
+      "configuration": 2,
+      "encoding": "key",
+      "instance_means": [
+        0.24845085197713015,
+        0.1961945336231894,
+        0.25163031459153523,
+        0.12881881687818716,
+        0.25185748789833245,
+        0.19982920237020382
+      ],
+      "mean_final_objective": 0.21279686788976301,
+      "optimizer": "pso",
+      "parameter_value": 4.2
+    },
+    {
+      "configuration": 3,
+      "encoding": "key",
+      "instance_means": [
+        0.2651781847892205,
+        0.2282976507590944,
+        0.26185701489315344,
+        0.14198537211246923,
+        0.26477518469249645,
+        0.21686686515918538
+      ],
+      "mean_final_objective": 0.22982671206760322,
+      "optimizer": "pso",
+      "parameter_value": 4.4
+    },
+    {
+      "configuration": 4,
+      "encoding": "key",
+      "instance_means": [
+        0.2919007430061659,
+        0.2218316744922256,
+        0.27921836129866984,
+        0.1666391675158684,
+        0.2913385628458665,
+        0.2324308147456866
+      ],
+      "mean_final_objective": 0.24722655398408047,
+      "optimizer": "pso",
+      "parameter_value": 5.0
+    },
+    {
+      "configuration": 0,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2926941371882578,
+        0.22704007203719087,
+        0.28203386284843873,
+        0.1850336096443166,
+        0.289673449958067,
+        0.2359622244252174
+      ],
+      "mean_final_objective": 0.25207289268358135,
+      "optimizer": "pso",
+      "parameter_value": 4.05
+    },
+    {
+      "configuration": 1,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2892320800074581,
+        0.24399329645891557,
+        0.2778984605855186,
+        0.20655042025704784,
+        0.2926908401574021,
+        0.2380320842540117
+      ],
+      "mean_final_objective": 0.25806619695339234,
+      "optimizer": "pso",
+      "parameter_value": 4.1
+    },
+    {
+      "configuration": 2,
+      "encoding": "scramble",
+      "instance_means": [
+        0.3039352379262597,
+        0.23425832177647687,
+        0.2872942834898753,
+        0.1550854124768877,
+        0.2827526312017716,
+        0.2176126167139747
+      ],
+      "mean_final_objective": 0.2468230839308743,
+      "optimizer": "pso",
+      "parameter_value": 4.2
+    },
+    {
+      "configuration": 3,
+      "encoding": "scramble",
+      "instance_means": [
+        0.2839505593618897,
+        0.23772848951203285,
+        0.29039832988494146,
+        0.17245768767555178,
+        0.27703682508105626,
+        0.21345296859981722
+      ],
+      "mean_final_objective": 0.24583747668588155,
+      "optimizer": "pso",
+      "parameter_value": 4.4
+    },
+    {
+      "configuration": 4,
+      "encoding": "scramble",
+      "instance_means": [
+        0.3011422462326973,
+        0.2363986746813531,
+        0.28599077036003584,
+        0.1973894813232048,
+        0.2822206715688052,
+        0.2476659253091188
+      ],
+      "mean_final_objective": 0.2584679615792025,
+      "optimizer": "pso",
+      "parameter_value": 5.0
+    }
+  ],
+  "scramble_manifest_sha256": "cda9c212d8a670394b44f8ab474b1b6c60a2835efb237fb94bbeda12715815f6",
+  "selected": {
+    "block_cma": {
+      "configuration": 3,
+      "mean_final_objective": 0.23137203528943828,
+      "parameter_value": 0.15
+    },
+    "block_de": {
+      "configuration": 0,
+      "mean_final_objective": 0.23238054748219938,
+      "parameter_value": 0.2
+    },
+    "block_pso": {
+      "configuration": 2,
+      "mean_final_objective": 0.2315913668340269,
+      "parameter_value": 4.2
+    },
+    "key_cma": {
+      "configuration": 4,
+      "mean_final_objective": 0.21308680690390058,
+      "parameter_value": 0.3
+    },
+    "key_de": {
+      "configuration": 2,
+      "mean_final_objective": 0.20850490733684665,
+      "parameter_value": 0.6
+    },
+    "key_pso": {
+      "configuration": 2,
+      "mean_final_objective": 0.21279686788976301,
+      "parameter_value": 4.2
+    },
+    "lex_cma": {
+      "configuration": 1,
+      "mean_final_objective": 0.23618470281226125,
+      "parameter_value": 0.01
+    },
+    "lex_de": {
+      "configuration": 1,
+      "mean_final_objective": 0.24197131211812517,
+      "parameter_value": 0.4
+    },
+    "lex_pso": {
+      "configuration": 2,
+      "mean_final_objective": 0.22639766171821576,
+      "parameter_value": 4.2
+    },
+    "scramble_cma": {
+      "configuration": 4,
+      "mean_final_objective": 0.25235816852617576,
+      "parameter_value": 0.3
+    },
+    "scramble_de": {
+      "configuration": 0,
+      "mean_final_objective": 0.2483522764145094,
+      "parameter_value": 0.2
+    },
+    "scramble_pso": {
+      "configuration": 3,
+      "mean_final_objective": 0.24583747668588155,
+      "parameter_value": 4.4
+    }
+  },
+  "selection_metric": "mean final objective after seed averaging within six instances",
+  "status": "frozen before held-out objective generation/evaluation",
+  "tie_rule": "within 1e-12 choose earliest listed candidate",
+  "training_proposals": 5400000,
+  "training_run_count": 1080
+}

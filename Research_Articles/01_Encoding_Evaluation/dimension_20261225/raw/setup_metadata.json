@@ -1,0 +1,2694 @@
+{
+  "created_utc": "2026-12-25T12:21:50.243857+00:00",
+  "total_setup_seconds": 1.9506179169998177,
+  "records": [
+    {
+      "path_id": 261225001,
+      "repetition": 0,
+      "initial_tuple": [
+        7,
+        2,
+        11,
+        5,
+        0,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225001,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225001,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225001,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225001,
+        0
+      ],
+      "instance_sha256": "520e67c53bb81a670fa1089b7e7a6540d69bd727e22d8998b1c52c1c65e14974",
+      "permutation_sha256": "6783fd662fd402f2964a713e18ccd3d6e866ccbd9f9c3771446ddb40171d8e44",
+      "key_fixed_permutation_sha256": "15da22ecf24daa804863452b44cad56055bb11baa69d803f7efce67c1bc96e41",
+      "key_vector_sha256": "a92f489bf39da890e7aa332666807b27b564e3f691b51cb52bf23db69f0bcac3",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.043983499999967535
+    },
+    {
+      "path_id": 261225001,
+      "repetition": 1,
+      "initial_tuple": [
+        9,
+        6,
+        10,
+        7,
+        1,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225001,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225001,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225001,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225001,
+        1
+      ],
+      "instance_sha256": "520e67c53bb81a670fa1089b7e7a6540d69bd727e22d8998b1c52c1c65e14974",
+      "permutation_sha256": "40f1dc43548281f6d6627fbf52fbce7def0778c19d143b20fb2eaadb2d0485d7",
+      "key_fixed_permutation_sha256": "ca13a37202a9c1eaa8e87aed13e5816701c46906419de989ab120858cceb17e0",
+      "key_vector_sha256": "fd248e7aaf42569579214945ef0dff57587ea83b90aa35c322c0a7cbee36b6b3",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.029026917000010144
+    },
+    {
+      "path_id": 261225001,
+      "repetition": 2,
+      "initial_tuple": [
+        11,
+        5,
+        7,
+        9,
+        0,
+        4
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225001,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225001,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225001,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225001,
+        2
+      ],
+      "instance_sha256": "520e67c53bb81a670fa1089b7e7a6540d69bd727e22d8998b1c52c1c65e14974",
+      "permutation_sha256": "c7c58a0f09bcf6be629fe3ffa1b6aaedae9d6adac125658d70ae4b848818a0fa",
+      "key_fixed_permutation_sha256": "28e0231a58e9499a05d186af57c8520fd040dbcb2fd4693dcaa5fbddf4fcced4",
+      "key_vector_sha256": "f46f6fded7487834e3ff408d7dd9ebc5c1a1294a12d7419331bdd7067f6e92c1",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03502379099995778
+    },
+    {
+      "path_id": 261225001,
+      "repetition": 3,
+      "initial_tuple": [
+        10,
+        9,
+        6,
+        0,
+        7,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225001,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225001,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225001,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225001,
+        3
+      ],
+      "instance_sha256": "520e67c53bb81a670fa1089b7e7a6540d69bd727e22d8998b1c52c1c65e14974",
+      "permutation_sha256": "dd04dd84256c69b556ed16f67f2e8114721ccb7d3fca020bfc5e0de071e0ec99",
+      "key_fixed_permutation_sha256": "159b6459cdcc42d7b5434ef4c5fa54f898927002201ab85bf57028f5af92f166",
+      "key_vector_sha256": "98a5b834100d79e28d5879b3f42f88040884fb34267df2e3edc3dca0031456f4",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02393133400005354
+    },
+    {
+      "path_id": 261225002,
+      "repetition": 0,
+      "initial_tuple": [
+        9,
+        11,
+        0,
+        1,
+        10,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225002,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225002,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225002,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225002,
+        0
+      ],
+      "instance_sha256": "0403dbb06cd44bc8324339b6c0077771c4a36a95ea7aa75d4085db1a658d7728",
+      "permutation_sha256": "25aac19dcd13becdbda2f09641d411eb8c313080c789057cb21fc5bd3353ecd7",
+      "key_fixed_permutation_sha256": "25cfc8c12b9287a91380ff334f0ce5925a7c630e3e565a7e86ed402f95c0ce1c",
+      "key_vector_sha256": "d9f7982d4fd8023aac5d644a3221f10e19faeb5d12084d0d08329ca641349837",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025101332999838633
+    },
+    {
+      "path_id": 261225002,
+      "repetition": 1,
+      "initial_tuple": [
+        11,
+        6,
+        4,
+        5,
+        2,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225002,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225002,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225002,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225002,
+        1
+      ],
+      "instance_sha256": "0403dbb06cd44bc8324339b6c0077771c4a36a95ea7aa75d4085db1a658d7728",
+      "permutation_sha256": "976e2f816a23f370b83ac4af90b62dd7df88dc90fd61640bfa3621bb91c8ce5f",
+      "key_fixed_permutation_sha256": "c34d0cd0486232301381d104feeaefbca6cc3f7b99d16b9b35eacf050b4f1b51",
+      "key_vector_sha256": "d37aa23c839483eb1d3af991caa1e7cc8df147f5d45c4ae35fada7e53fca14da",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.0239087089998975
+    },
+    {
+      "path_id": 261225002,
+      "repetition": 2,
+      "initial_tuple": [
+        10,
+        7,
+        8,
+        1,
+        0,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225002,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225002,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225002,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225002,
+        2
+      ],
+      "instance_sha256": "0403dbb06cd44bc8324339b6c0077771c4a36a95ea7aa75d4085db1a658d7728",
+      "permutation_sha256": "671cb70523632038b2fc29d96405598388a981eb8bafa77df8df3a394d34a788",
+      "key_fixed_permutation_sha256": "0236731afc5f596b40147a48e2b2fabdf1608b62e51dfe5738631e1eb4f0e061",
+      "key_vector_sha256": "730558e154b30fad7a1d0c799589d3dd5c1e0a020a86570bedbc9917e3ee2fd4",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.023232540999970297
+    },
+    {
+      "path_id": 261225002,
+      "repetition": 3,
+      "initial_tuple": [
+        11,
+        1,
+        7,
+        6,
+        8,
+        5
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225002,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225002,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225002,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225002,
+        3
+      ],
+      "instance_sha256": "0403dbb06cd44bc8324339b6c0077771c4a36a95ea7aa75d4085db1a658d7728",
+      "permutation_sha256": "1805ee1a8dfe21dd2d3c4cb44eb21deda9fab94587ec9da3e587ebb415abbdf3",
+      "key_fixed_permutation_sha256": "18e6db15d2640c6d61bebf2554b598079ab3c1d200a33bc12e58af1b47743950",
+      "key_vector_sha256": "4337b2f6043eb9b87322ef142606df4fe184c37b8f7f6b7cd95527bfacc88559",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025104167000108646
+    },
+    {
+      "path_id": 261225003,
+      "repetition": 0,
+      "initial_tuple": [
+        3,
+        1,
+        7,
+        11,
+        6,
+        0
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225003,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225003,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225003,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225003,
+        0
+      ],
+      "instance_sha256": "e653348d3a2c80a17769a7011203bd272fbf4ec46187d27ed0c4fcf34483492f",
+      "permutation_sha256": "2ec887d273ab00a6b1e1ec9807a10226cd64a8a5f97c62502bf954020958cb46",
+      "key_fixed_permutation_sha256": "870a081909130caadda060a44bfeae36d562ba904bb0177ddb7bc93388ba4de2",
+      "key_vector_sha256": "48330f7669c652669de2de7e261da60b4678af8ce4f5f438ba137ce7abab36e3",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.024419374999979482
+    },
+    {
+      "path_id": 261225003,
+      "repetition": 1,
+      "initial_tuple": [
+        4,
+        0,
+        11,
+        10,
+        3,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225003,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225003,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225003,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225003,
+        1
+      ],
+      "instance_sha256": "e653348d3a2c80a17769a7011203bd272fbf4ec46187d27ed0c4fcf34483492f",
+      "permutation_sha256": "bbc30b27f61698da6954f146382553176c3b87c90db1341474da20bbd1ec5a23",
+      "key_fixed_permutation_sha256": "61962fc38ca29b940d624765c325f68f31534065b1c4eb2da5ae0ab717e82e6b",
+      "key_vector_sha256": "941be24caeade61d2e7f426607c6c83176f102a81d0a02c3ceea636c15d13399",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.023393499999883716
+    },
+    {
+      "path_id": 261225003,
+      "repetition": 2,
+      "initial_tuple": [
+        3,
+        1,
+        7,
+        11,
+        4,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225003,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225003,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225003,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225003,
+        2
+      ],
+      "instance_sha256": "e653348d3a2c80a17769a7011203bd272fbf4ec46187d27ed0c4fcf34483492f",
+      "permutation_sha256": "211b6b5206a85f2f95934504ba5502ee68f741b1427e2ca3731a3ed0409f0403",
+      "key_fixed_permutation_sha256": "bd2e6c37bb60ec720de538ba34c940e328b039a888e7916f55a77404e344233d",
+      "key_vector_sha256": "91301b07ddd23ec929ee1cff24738a8d18a6cd4c604f43c3327ad6063f9c4e1c",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02465345900009197
+    },
+    {
+      "path_id": 261225003,
+      "repetition": 3,
+      "initial_tuple": [
+        3,
+        6,
+        4,
+        7,
+        10,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225003,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225003,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225003,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225003,
+        3
+      ],
+      "instance_sha256": "e653348d3a2c80a17769a7011203bd272fbf4ec46187d27ed0c4fcf34483492f",
+      "permutation_sha256": "c22ec03c7fb8c46d3269bfcc338eeacda9e0c557d70737957afe90eaee769f16",
+      "key_fixed_permutation_sha256": "bde0aade429d8ec4510bf5386a3489f61c4703cdf36fa22edb20d957f30cee78",
+      "key_vector_sha256": "f7129c050de2cf3c9f4aea62c553080e8f506d603262ee388cca6bd157f12240",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02480237500003568
+    },
+    {
+      "path_id": 261225004,
+      "repetition": 0,
+      "initial_tuple": [
+        10,
+        5,
+        11,
+        7,
+        2,
+        0
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225004,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225004,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225004,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225004,
+        0
+      ],
+      "instance_sha256": "75decd4b72b63e1a8ea992d4a96e29cada31ec61b408099788ddef12f12123cb",
+      "permutation_sha256": "109759454ebe89ff2218341b601f16286e17c59a77c416ba5412de7385a66ac4",
+      "key_fixed_permutation_sha256": "d3dc8581c1dab9a14d2b458c771971490ef918ae5893e131ea5b520bff4029a2",
+      "key_vector_sha256": "e05cc34d950d136b5d1012e999337525741a9685eb0ce4aa9a219979924c3706",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.021520249999866792
+    },
+    {
+      "path_id": 261225004,
+      "repetition": 1,
+      "initial_tuple": [
+        5,
+        11,
+        6,
+        7,
+        9,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225004,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225004,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225004,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225004,
+        1
+      ],
+      "instance_sha256": "75decd4b72b63e1a8ea992d4a96e29cada31ec61b408099788ddef12f12123cb",
+      "permutation_sha256": "75b91c097eb132857f437516bed61031ebfeb754cc0623b37ab682c9f3672d11",
+      "key_fixed_permutation_sha256": "05693a35eb92a5ab89ef8e05012d947ab5c13261ca83cf94d61fb1de5f7ece75",
+      "key_vector_sha256": "d9c0998a694b9fc948347e28f726c806da6759058ba148f947da7deed5eab99c",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.022227667000151996
+    },
+    {
+      "path_id": 261225004,
+      "repetition": 2,
+      "initial_tuple": [
+        1,
+        7,
+        11,
+        6,
+        5,
+        2
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225004,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225004,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225004,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225004,
+        2
+      ],
+      "instance_sha256": "75decd4b72b63e1a8ea992d4a96e29cada31ec61b408099788ddef12f12123cb",
+      "permutation_sha256": "4f2fd17a1dd5106c1c1302c19597ce5108f82c766324c42ebfe81cb5e79e24f0",
+      "key_fixed_permutation_sha256": "d944721bd6231100f184fda5a54ce523fa3798c32474b2ca8d6591c9cea9f19d",
+      "key_vector_sha256": "f9f75174424b1cca73f9c299889780efe45a2f22810a3a2d9ca34de7978eb07e",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.027597750000040833
+    },
+    {
+      "path_id": 261225004,
+      "repetition": 3,
+      "initial_tuple": [
+        8,
+        9,
+        4,
+        11,
+        7,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225004,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225004,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225004,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225004,
+        3
+      ],
+      "instance_sha256": "75decd4b72b63e1a8ea992d4a96e29cada31ec61b408099788ddef12f12123cb",
+      "permutation_sha256": "4439bdefa2924f7e749223aa2d40a945ed35c6acb1fb576371b2de21e9996924",
+      "key_fixed_permutation_sha256": "c4c4e3eced7e5cff40871f0611c24651f769f773667be5d427b590fddfbe5870",
+      "key_vector_sha256": "13a19a3555e41574855832ee0da72a409cf5fa16d98a49526d5ac549d38c2de8",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02537962500014146
+    },
+    {
+      "path_id": 261225005,
+      "repetition": 0,
+      "initial_tuple": [
+        0,
+        1,
+        5,
+        6,
+        9,
+        4
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225005,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225005,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225005,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225005,
+        0
+      ],
+      "instance_sha256": "4173bd8d58f5523597fc570774533ca58c2179ca75b3af0a9932fc7296e95bc8",
+      "permutation_sha256": "721a1377b2ba082699c646ab05a65e02e1cb6708b5b659f884ce90f4bd6b7b4d",
+      "key_fixed_permutation_sha256": "b1f36a0210a7a0e9efeb1cddd3dea5fd76ae5c2322ecde850b74e57f7860e571",
+      "key_vector_sha256": "508d6160bb3a122c3a321b17f2616c54a902bfbdc42364131289484af2bb894e",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02157933399985268
+    },
+    {
+      "path_id": 261225005,
+      "repetition": 1,
+      "initial_tuple": [
+        7,
+        3,
+        8,
+        5,
+        4,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225005,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225005,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225005,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225005,
+        1
+      ],
+      "instance_sha256": "4173bd8d58f5523597fc570774533ca58c2179ca75b3af0a9932fc7296e95bc8",
+      "permutation_sha256": "8cd56c39f4983aa089d4ef890a899cc47e46978c17bc7abb1b42b5e8794a7738",
+      "key_fixed_permutation_sha256": "54c5c03690e669f9df4f748b013039f7cda0d1c69cc7e7f2fc196f5ec7d77f87",
+      "key_vector_sha256": "e085d804676de5fce453d76b3cd623d4e348b3a401832d4c9a6a9293186f8105",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02458241700014696
+    },
+    {
+      "path_id": 261225005,
+      "repetition": 2,
+      "initial_tuple": [
+        3,
+        11,
+        1,
+        0,
+        6,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225005,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225005,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225005,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225005,
+        2
+      ],
+      "instance_sha256": "4173bd8d58f5523597fc570774533ca58c2179ca75b3af0a9932fc7296e95bc8",
+      "permutation_sha256": "a02c06f02160aa45b20275ec89185e10cb20b94b4f97ee26edc140c5eee75df1",
+      "key_fixed_permutation_sha256": "8ced1b99883eead26a52aaddd1c280c3458ecb492c2fe0571b30ad5dc0b8564a",
+      "key_vector_sha256": "ba064d8df7cea96557803ed93320d0eef16148510ab5225bcc717ac717566652",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025268874999937907
+    },
+    {
+      "path_id": 261225005,
+      "repetition": 3,
+      "initial_tuple": [
+        0,
+        11,
+        6,
+        2,
+        9,
+        5
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225005,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225005,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225005,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225005,
+        3
+      ],
+      "instance_sha256": "4173bd8d58f5523597fc570774533ca58c2179ca75b3af0a9932fc7296e95bc8",
+      "permutation_sha256": "a19b5d5a96857a8519abfe602df50df85232c5d4f38f396301070db59e581f77",
+      "key_fixed_permutation_sha256": "5d238078051e79c3e66a0cbc6142c73a5c70a26553a4a74763cdb8470adc7fd8",
+      "key_vector_sha256": "53e20a746bfeaeeb89d2aa8e083a30a9ddf0efa892d00c5805020b7996f7ab2a",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.0225972499999898
+    },
+    {
+      "path_id": 261225006,
+      "repetition": 0,
+      "initial_tuple": [
+        7,
+        6,
+        10,
+        11,
+        3,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225006,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225006,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225006,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225006,
+        0
+      ],
+      "instance_sha256": "91c66d967b8e9da9bcfd218f29fcc2801e5301d7f272913df374a04814b78298",
+      "permutation_sha256": "14fa73099aa35bcd5e8becde9b60fda06a498ed821b4f49a4439215b1aa67f96",
+      "key_fixed_permutation_sha256": "c5ad2bda5ad201cdc90b52a4c35ca388acf3b580cf45007095c4f9645e0efcae",
+      "key_vector_sha256": "bc63d5836c40617b298f354fd3e62d660646445670b1557eb0204c27aa6b19a9",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.022629708000067694
+    },
+    {
+      "path_id": 261225006,
+      "repetition": 1,
+      "initial_tuple": [
+        6,
+        2,
+        8,
+        11,
+        4,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225006,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225006,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225006,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225006,
+        1
+      ],
+      "instance_sha256": "91c66d967b8e9da9bcfd218f29fcc2801e5301d7f272913df374a04814b78298",
+      "permutation_sha256": "e3a95d2df9e5d173a7fc0801a15952ea10bd9069e25dddde1b316fc5daa00d7f",
+      "key_fixed_permutation_sha256": "e86569a83cf872df820c74ad91809bbf7991c87ad19bd34e624e510fd8ad4bfc",
+      "key_vector_sha256": "afbd6578c1a0f37c1f5a4303430b8166f77df80e62124b00a7517ee2947686b1",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.023726333000013256
+    },
+    {
+      "path_id": 261225006,
+      "repetition": 2,
+      "initial_tuple": [
+        11,
+        3,
+        4,
+        7,
+        6,
+        1
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225006,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225006,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225006,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225006,
+        2
+      ],
+      "instance_sha256": "91c66d967b8e9da9bcfd218f29fcc2801e5301d7f272913df374a04814b78298",
+      "permutation_sha256": "aca79f7b0d138cbfd78a04eaf15d973f5d058fafa41aaa5b98f73f931dfcc3ca",
+      "key_fixed_permutation_sha256": "f48828f4352d331078608c50264245ca4644651f4ad1becbbf3cfcd89976cf00",
+      "key_vector_sha256": "8132a90ddb0de33b0289bcc011b447de891971daf2864a378a2fb247173e9b6d",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.027658292000069196
+    },
+    {
+      "path_id": 261225006,
+      "repetition": 3,
+      "initial_tuple": [
+        5,
+        9,
+        10,
+        6,
+        2,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225006,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225006,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225006,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225006,
+        3
+      ],
+      "instance_sha256": "91c66d967b8e9da9bcfd218f29fcc2801e5301d7f272913df374a04814b78298",
+      "permutation_sha256": "0b6d3336180f4f2b42e8ad8670dce71cf9773df8a39a053eba5103a1ac5e95a6",
+      "key_fixed_permutation_sha256": "fd7426278aafcb5f066d32da8d0b925368c973653e9c347f32d5148488a965fa",
+      "key_vector_sha256": "ebf6a18e81325050615cd21504b7e0fadcb4d70694ae7f3ad919473a2b386b59",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.027350207999916165
+    },
+    {
+      "path_id": 261225007,
+      "repetition": 0,
+      "initial_tuple": [
+        5,
+        3,
+        6,
+        10,
+        1,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225007,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225007,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225007,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225007,
+        0
+      ],
+      "instance_sha256": "2027e3afd007f0ed217c6f3bdea0b6a889619d28d0272e472f83b380753f9ea7",
+      "permutation_sha256": "18aad6e580b555dc9887cce2b7636c4df2afa3e5307195b07a89020bad714e15",
+      "key_fixed_permutation_sha256": "6462cd31df2cf761a3ef4fa56dde0c9024ca83b98c7bb4a3ac0f3ab61f84a361",
+      "key_vector_sha256": "4bdd3dfa00b0cbd07b49e50ae75291661f93c4312b0ac40291aacaaa56e0d23d",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025583832999927836
+    },
+    {
+      "path_id": 261225007,
+      "repetition": 1,
+      "initial_tuple": [
+        9,
+        8,
+        4,
+        3,
+        1,
+        5
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225007,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225007,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225007,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225007,
+        1
+      ],
+      "instance_sha256": "2027e3afd007f0ed217c6f3bdea0b6a889619d28d0272e472f83b380753f9ea7",
+      "permutation_sha256": "62c19cba58e2d3f042cb61d6615f9894c16725ed3be3650f77960b32f989bed8",
+      "key_fixed_permutation_sha256": "66cde80a3cf635852b53e529e2fc3a96f011d7bd767f11ae8e2ce8a0489913b4",
+      "key_vector_sha256": "82c2b7ea172f599cc59b109882f69c86b3931414b9642d4ac535eb4eaf16ec4d",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02439304099993933
+    },
+    {
+      "path_id": 261225007,
+      "repetition": 2,
+      "initial_tuple": [
+        10,
+        3,
+        6,
+        4,
+        8,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225007,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225007,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225007,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225007,
+        2
+      ],
+      "instance_sha256": "2027e3afd007f0ed217c6f3bdea0b6a889619d28d0272e472f83b380753f9ea7",
+      "permutation_sha256": "f52c46f9e6afe7109f3df979df2203be56ce2936b4b92a4b63b22f5f19c2ce08",
+      "key_fixed_permutation_sha256": "89943c542905fe75ef24b85e052c5ad1fb2a81877a1f1d57916dcbfb5dbc1bb8",
+      "key_vector_sha256": "4206beb35c29c5d33522096425932ed73d3be4158562770ffc90f64be0ccaffd",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.030412333999947805
+    },
+    {
+      "path_id": 261225007,
+      "repetition": 3,
+      "initial_tuple": [
+        1,
+        11,
+        2,
+        5,
+        4,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225007,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225007,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225007,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225007,
+        3
+      ],
+      "instance_sha256": "2027e3afd007f0ed217c6f3bdea0b6a889619d28d0272e472f83b380753f9ea7",
+      "permutation_sha256": "c504c861eadd180a5dec4b605ee535ade1d4d357290abdd985167ca3d8b5258f",
+      "key_fixed_permutation_sha256": "d75a2df2b7d66f1c6485bbfa3078f9f7cd58a230c4c6891a6b2cc4ef051dc273",
+      "key_vector_sha256": "d672fb330f32f969a0a303f2a4c1a4194904908894415751c343646b21729508",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.029416250000167565
+    },
+    {
+      "path_id": 261225008,
+      "repetition": 0,
+      "initial_tuple": [
+        7,
+        11,
+        6,
+        1,
+        0,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225008,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225008,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225008,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225008,
+        0
+      ],
+      "instance_sha256": "b48fee683b46ec2708a2d14c19fb45e7e9e9965944d31192a38561b6a807a81e",
+      "permutation_sha256": "0b25044ebae3039d94a3548bf520dbe32b3bdb171c47c3c1319b20187aae5f40",
+      "key_fixed_permutation_sha256": "2bf110a55fef88455d694ef27c1f253ce5da3de6938b3fe867ca59086d8de10f",
+      "key_vector_sha256": "522a40760c52a28f66d8bd66596e43948fea795204ce9258413ce2dfe034221c",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02594645799990758
+    },
+    {
+      "path_id": 261225008,
+      "repetition": 1,
+      "initial_tuple": [
+        3,
+        6,
+        11,
+        0,
+        8,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225008,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225008,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225008,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225008,
+        1
+      ],
+      "instance_sha256": "b48fee683b46ec2708a2d14c19fb45e7e9e9965944d31192a38561b6a807a81e",
+      "permutation_sha256": "1764393de233b5f0fea10daf1f89421f79ab8f1da9988c8354b5bc18e2e32c3c",
+      "key_fixed_permutation_sha256": "b27d75a9bd51ba0ceccf83edb566fe071cfe801e7edd220b28d2301fb152475d",
+      "key_vector_sha256": "5d7a10e42f3edb3f4e957409acc5973b15bf290b59d1a7d2e80a1ad3ebc78db7",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.029582542000071044
+    },
+    {
+      "path_id": 261225008,
+      "repetition": 2,
+      "initial_tuple": [
+        3,
+        2,
+        5,
+        10,
+        4,
+        0
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225008,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225008,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225008,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225008,
+        2
+      ],
+      "instance_sha256": "b48fee683b46ec2708a2d14c19fb45e7e9e9965944d31192a38561b6a807a81e",
+      "permutation_sha256": "433670f7e1b56a141a74481b426af8a58f5c57183e747d9954425fc8c8628a60",
+      "key_fixed_permutation_sha256": "877beeb51add50995810e35ab0d99f4dbadf3dda7895f96196847c6114778e62",
+      "key_vector_sha256": "635ea748c55909883cbe104da2e6c1f1f1d2e7bd666a32d887fdb7e3658d19de",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.024463665999974182
+    },
+    {
+      "path_id": 261225008,
+      "repetition": 3,
+      "initial_tuple": [
+        4,
+        3,
+        2,
+        6,
+        11,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225008,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225008,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225008,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225008,
+        3
+      ],
+      "instance_sha256": "b48fee683b46ec2708a2d14c19fb45e7e9e9965944d31192a38561b6a807a81e",
+      "permutation_sha256": "fdaa7a1dcc5e3338c8f8e1bdc7fef43a6ec953b7bc14ef5edbfe50df82b75fad",
+      "key_fixed_permutation_sha256": "165ab41211cd861cb11b73b895a960bb3d7ca9e6885b19706410ba8b24133062",
+      "key_vector_sha256": "5b35c06605982cd5371888176581a743142c50f096e3513470876f198086cd25",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.023037040999952296
+    },
+    {
+      "path_id": 261225009,
+      "repetition": 0,
+      "initial_tuple": [
+        3,
+        8,
+        11,
+        7,
+        4,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225009,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225009,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225009,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225009,
+        0
+      ],
+      "instance_sha256": "1525d827c711ce01a49eceffeb1a00a593dba1da521cd1e0493d348f8a3f92e3",
+      "permutation_sha256": "54094cce7bf23604d24450e5eb03b6f3a8d04e5181d1bae0fb5341ccb90a31b3",
+      "key_fixed_permutation_sha256": "763e205d76ae0ec1500b8b284fb72c3187cd5071a1bcd981a011fcf6d788cfb5",
+      "key_vector_sha256": "249a3109fa10b0198249af5917a356767d2ef60f097de2233c1f27f5e322f431",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.023195624999971187
+    },
+    {
+      "path_id": 261225009,
+      "repetition": 1,
+      "initial_tuple": [
+        0,
+        6,
+        4,
+        10,
+        1,
+        9
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225009,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225009,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225009,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225009,
+        1
+      ],
+      "instance_sha256": "1525d827c711ce01a49eceffeb1a00a593dba1da521cd1e0493d348f8a3f92e3",
+      "permutation_sha256": "84d8c577a8a80df8b450be5f692381599e468cb45545c1b69fbaa30820370181",
+      "key_fixed_permutation_sha256": "331740e56e9adde5137ce48d97afebf58e1731f8eabc23ed3226acc351039afb",
+      "key_vector_sha256": "808dc1c326e16f1766367414d453786ae8481de1d8e008d61c753d826f631c7a",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.028555417000006855
+    },
+    {
+      "path_id": 261225009,
+      "repetition": 2,
+      "initial_tuple": [
+        8,
+        3,
+        0,
+        7,
+        5,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225009,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225009,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225009,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225009,
+        2
+      ],
+      "instance_sha256": "1525d827c711ce01a49eceffeb1a00a593dba1da521cd1e0493d348f8a3f92e3",
+      "permutation_sha256": "218aeaa524414638a4bb6924b096a481b6f5fcac2ded548d8825182f7e8f604d",
+      "key_fixed_permutation_sha256": "0481572a952088605a1730cd1021716aebbfc2cab999d16790b958b06ed5ee51",
+      "key_vector_sha256": "f73005af35df72c12d2135826d065c1ff81e49b7fafef9a1109aad73dae4ffc3",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03236562500001128
+    },
+    {
+      "path_id": 261225009,
+      "repetition": 3,
+      "initial_tuple": [
+        1,
+        9,
+        0,
+        8,
+        6,
+        2
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225009,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225009,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225009,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225009,
+        3
+      ],
+      "instance_sha256": "1525d827c711ce01a49eceffeb1a00a593dba1da521cd1e0493d348f8a3f92e3",
+      "permutation_sha256": "84179bfb947bcd30dc9a6b67c7977e9c84d9774f46a3ce1e2a135b2acc937afb",
+      "key_fixed_permutation_sha256": "b2c7bc7a1a582ecbd48e697558c1a122ab87dc72d769c99220e816b534d221f1",
+      "key_vector_sha256": "42ef04bedb81812e88debd4e769f5255fbd145d55d3d5a36fb6e811c3efe4c44",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03563187499980813
+    },
+    {
+      "path_id": 261225010,
+      "repetition": 0,
+      "initial_tuple": [
+        6,
+        7,
+        5,
+        4,
+        1,
+        2
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225010,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225010,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225010,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225010,
+        0
+      ],
+      "instance_sha256": "2e48d873a2ca04e97857fdf343dcbd3ea0195ec4cd690a40c79f3b223f0b5b18",
+      "permutation_sha256": "90c0ded237e29c730100736e5a7632cbab46222065bb6e1b3c69a3b496f0e99c",
+      "key_fixed_permutation_sha256": "351de3eb33f4f020e701b9767adf82ac342cfbc9658cae873343c578c7b2272e",
+      "key_vector_sha256": "800508ab7fbfff02c56eb93a5abff2aa90a8999d1adb8670fe76c0652d687285",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.04284545900009107
+    },
+    {
+      "path_id": 261225010,
+      "repetition": 1,
+      "initial_tuple": [
+        8,
+        7,
+        10,
+        5,
+        3,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225010,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225010,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225010,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225010,
+        1
+      ],
+      "instance_sha256": "2e48d873a2ca04e97857fdf343dcbd3ea0195ec4cd690a40c79f3b223f0b5b18",
+      "permutation_sha256": "fa0a4176d30cc4768dfcfe8f25eddc25b96794a35969b101b02b9f873c522acb",
+      "key_fixed_permutation_sha256": "d03033fb59c0cff0a1a1d4a7f89b7e9062402b2f7a5155898868151aa7d40022",
+      "key_vector_sha256": "ea7457d9583d247000f6b4bd3fcd6ce1bb52e10034d3f7224896bdc8a42bd70b",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.04197466699997676
+    },
+    {
+      "path_id": 261225010,
+      "repetition": 2,
+      "initial_tuple": [
+        5,
+        4,
+        11,
+        6,
+        10,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225010,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225010,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225010,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225010,
+        2
+      ],
+      "instance_sha256": "2e48d873a2ca04e97857fdf343dcbd3ea0195ec4cd690a40c79f3b223f0b5b18",
+      "permutation_sha256": "7f6cbb4c14162c4f3aa2428092d4ad25304783d357ababc69019013993428d8f",
+      "key_fixed_permutation_sha256": "1321c3aa0fe93e7e0b9c5a63f614422eb5c32bd2ce973db4f57e7e046261148d",
+      "key_vector_sha256": "78da267a46d2908475143c791c3d74fbcfc6ed33cdd3cb21a963c148767ad94a",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03299154199999066
+    },
+    {
+      "path_id": 261225010,
+      "repetition": 3,
+      "initial_tuple": [
+        10,
+        9,
+        1,
+        11,
+        2,
+        5
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225010,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225010,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225010,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225010,
+        3
+      ],
+      "instance_sha256": "2e48d873a2ca04e97857fdf343dcbd3ea0195ec4cd690a40c79f3b223f0b5b18",
+      "permutation_sha256": "a76a78320ab6aac3fa24d68ad89720ac23ec36052ce2e9ac719fa46a782080b2",
+      "key_fixed_permutation_sha256": "e0c0cedba8615c8e2728ee74339f487d3acce8c13d6efb51011c86ceb25b50f2",
+      "key_vector_sha256": "7c8c217c7316ac25273ec6b8b501d94f94943d7382a2b30c59138d1cf14e6dcb",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.046130416999858426
+    },
+    {
+      "path_id": 261225011,
+      "repetition": 0,
+      "initial_tuple": [
+        2,
+        10,
+        11,
+        1,
+        8,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225011,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225011,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225011,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225011,
+        0
+      ],
+      "instance_sha256": "a9f350af798acf0a37db6470ee32b1d1b2b20ebd27d07a29ff5fad742aa8e06b",
+      "permutation_sha256": "400a31cc7ebee2431229fa1289c833cdb3611f24ab92fc8e5fb839a6409570df",
+      "key_fixed_permutation_sha256": "81b6d45c2bc6e97c2a855e0cbd7d461d6821e9c1d9f84f8dc195c11c1407c7da",
+      "key_vector_sha256": "a21dfce7147514bd9c547e0a15685c13194da8957b2d7bce5177bccd2ce71c75",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.04067904099997577
+    },
+    {
+      "path_id": 261225011,
+      "repetition": 1,
+      "initial_tuple": [
+        11,
+        8,
+        2,
+        3,
+        9,
+        0
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225011,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225011,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225011,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225011,
+        1
+      ],
+      "instance_sha256": "a9f350af798acf0a37db6470ee32b1d1b2b20ebd27d07a29ff5fad742aa8e06b",
+      "permutation_sha256": "72dd0eed441a57963de4f61714e40df8b9e4c74264d5d6cfeb1d553061e25c43",
+      "key_fixed_permutation_sha256": "4f28d7db7e9227b4ac976c1e02fac99a057b7abd5a9f6a66ffde6b28ef25300d",
+      "key_vector_sha256": "76b1424acad689d573a3cd3f9cfc41608a2848103b1e0346c11c21bb9afbbe5f",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03342829100006384
+    },
+    {
+      "path_id": 261225011,
+      "repetition": 2,
+      "initial_tuple": [
+        2,
+        11,
+        4,
+        3,
+        6,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225011,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225011,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225011,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225011,
+        2
+      ],
+      "instance_sha256": "a9f350af798acf0a37db6470ee32b1d1b2b20ebd27d07a29ff5fad742aa8e06b",
+      "permutation_sha256": "4f8da7d88c2367f46310ff7c9b2857e751b155b431a0e19f15fa18e9c06ee251",
+      "key_fixed_permutation_sha256": "f6bcb084ad9fdb3541991041fa8e8abfa36f633f7d27f84c6e367cfe6d3e106d",
+      "key_vector_sha256": "d0202063171d1496ca5f274b422a40e4581e8525aa2f2859aaec1dea4e471790",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.03375154099990141
+    },
+    {
+      "path_id": 261225011,
+      "repetition": 3,
+      "initial_tuple": [
+        2,
+        9,
+        8,
+        10,
+        0,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225011,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225011,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225011,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225011,
+        3
+      ],
+      "instance_sha256": "a9f350af798acf0a37db6470ee32b1d1b2b20ebd27d07a29ff5fad742aa8e06b",
+      "permutation_sha256": "2411291976c48460f1c06f9ca6b7d0ed32b9c858f920613f5c1a5798e105afe8",
+      "key_fixed_permutation_sha256": "a36cb55be10b78a2f7e13f2d5238ad42934ddecc342c3a35085896901b35cc9a",
+      "key_vector_sha256": "3ead55dc4b3ebe297dce0519d03f7746419d6159dde8b8448b2307d073ff39c7",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.033466332999978476
+    },
+    {
+      "path_id": 261225012,
+      "repetition": 0,
+      "initial_tuple": [
+        1,
+        2,
+        5,
+        0,
+        9,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225012,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225012,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225012,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225012,
+        0
+      ],
+      "instance_sha256": "cb6727cebd7d8654a02df9e5b01ab17245357f342d66f84be5d4d77d66cd9090",
+      "permutation_sha256": "0730a1117fac6dc9a88b69d3de3e0087cae42888be16746d9d2436625d252ed9",
+      "key_fixed_permutation_sha256": "bdb67f5022146bd7be559ce15b7cca9a2beb3c5254b9fadbd35f6b1075ea0f5c",
+      "key_vector_sha256": "e2615c93704f87b0bf98504bad258815b9494bd8ade7a3e96441f94b446cfb71",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025256500000068627
+    },
+    {
+      "path_id": 261225012,
+      "repetition": 1,
+      "initial_tuple": [
+        2,
+        11,
+        1,
+        0,
+        4,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225012,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225012,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225012,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225012,
+        1
+      ],
+      "instance_sha256": "cb6727cebd7d8654a02df9e5b01ab17245357f342d66f84be5d4d77d66cd9090",
+      "permutation_sha256": "92ea645cf0a76bbb0a4436bd8f92c2836bcef17ce4c5fda4f0642c13862e53ee",
+      "key_fixed_permutation_sha256": "3ff702223e539b2b4b931e379d301e72e14e354c1b8a7c123caa49843ef007e7",
+      "key_vector_sha256": "dbd82a3996a65350852c42ef54b9d6a7a3267fd0c3ee4042416da2b4b7ddc0df",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.024645792000001165
+    },
+    {
+      "path_id": 261225012,
+      "repetition": 2,
+      "initial_tuple": [
+        7,
+        5,
+        4,
+        8,
+        6,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225012,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225012,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225012,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225012,
+        2
+      ],
+      "instance_sha256": "cb6727cebd7d8654a02df9e5b01ab17245357f342d66f84be5d4d77d66cd9090",
+      "permutation_sha256": "691c54f9343ef2312ddbffe1503b1340000fd736ec83494af025139167e02651",
+      "key_fixed_permutation_sha256": "41e599410b7699913047512d85ef4e44ba731ad1e76c3f76024193f6b3c03813",
+      "key_vector_sha256": "460155f9572332fd3a7266146d1ca2e62d6b6b252eef09b6a998b988d13ab303",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.029747625000027256
+    },
+    {
+      "path_id": 261225012,
+      "repetition": 3,
+      "initial_tuple": [
+        0,
+        2,
+        11,
+        4,
+        5,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225012,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225012,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225012,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225012,
+        3
+      ],
+      "instance_sha256": "cb6727cebd7d8654a02df9e5b01ab17245357f342d66f84be5d4d77d66cd9090",
+      "permutation_sha256": "f3fe652e870f48ce4b5f77cb64fe8911495c23c19860967bac92b9129020c507",
+      "key_fixed_permutation_sha256": "f9b287ddc86ab95c35169fdf132733cf1f270c887a2f39f303d7394d86af7e7a",
+      "key_vector_sha256": "987111d0d0f03df2b7785bd54b663da9bbee234568bcfd9f97e7905ea3266487",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.026949958999921364
+    },
+    {
+      "path_id": 261225013,
+      "repetition": 0,
+      "initial_tuple": [
+        4,
+        7,
+        8,
+        11,
+        10,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225013,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225013,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225013,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225013,
+        0
+      ],
+      "instance_sha256": "d8e3caaa969bf419632b7220a60cc17dacc9ae03d79521a21902c262d581da3a",
+      "permutation_sha256": "5d2ce952fe0a37cd0c4420be7fa3919e4ef4dc87c0b48c8ca4ae5cf33d2c404e",
+      "key_fixed_permutation_sha256": "9700d554ed4971db6dac4f016fd8ea519d96ea5f0891193bb5af586c34db5c67",
+      "key_vector_sha256": "53794c7ce83b5dfafd3d0b71d09aa2d30ecdc1b34f6a919b51bc42ad6841835d",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02393112499999006
+    },
+    {
+      "path_id": 261225013,
+      "repetition": 1,
+      "initial_tuple": [
+        0,
+        9,
+        10,
+        1,
+        7,
+        8
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225013,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225013,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225013,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225013,
+        1
+      ],
+      "instance_sha256": "d8e3caaa969bf419632b7220a60cc17dacc9ae03d79521a21902c262d581da3a",
+      "permutation_sha256": "bc19317b75f55bcc95f948cc51b2b8a49f19a67328bc977edbe01f2e4881d22b",
+      "key_fixed_permutation_sha256": "c90dfd5eb207c6b5b0ec0b852a167f63884629884495f9c14f12a53aea989acb",
+      "key_vector_sha256": "41335e446495185dc7f77e6e95823a2ed5ecb4aa7d0564775d86521e3b1cb76c",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.026681207999899925
+    },
+    {
+      "path_id": 261225013,
+      "repetition": 2,
+      "initial_tuple": [
+        3,
+        4,
+        7,
+        2,
+        9,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225013,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225013,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225013,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225013,
+        2
+      ],
+      "instance_sha256": "d8e3caaa969bf419632b7220a60cc17dacc9ae03d79521a21902c262d581da3a",
+      "permutation_sha256": "2ec1d729ec406ffdaa858eafe81dacd2d229e861c3a2221fcd954587e4b38d39",
+      "key_fixed_permutation_sha256": "fdd43bc796b2166f8342f9b3c6f0dc8dbd493756d340745591f42b0649c2064e",
+      "key_vector_sha256": "4547e04be1f4e4551dbfa0599eb41b402d8a084e6d7a6943849dddbf738c040d",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.027404416999843306
+    },
+    {
+      "path_id": 261225013,
+      "repetition": 3,
+      "initial_tuple": [
+        5,
+        0,
+        1,
+        4,
+        6,
+        7
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225013,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225013,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225013,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225013,
+        3
+      ],
+      "instance_sha256": "d8e3caaa969bf419632b7220a60cc17dacc9ae03d79521a21902c262d581da3a",
+      "permutation_sha256": "42a6140d2896a15cd7bd9b9fb233d02228c0d80486ceb90790c011f2613a46a7",
+      "key_fixed_permutation_sha256": "7cb35760c59c785803683c11efa2e85740d32169cc5c147662f911d43d33fe8c",
+      "key_vector_sha256": "bd0fdf8dde73e03d32312a45ca1205b91d41f09da80907f97f6d2ee4d9cf653f",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.024642083000117054
+    },
+    {
+      "path_id": 261225014,
+      "repetition": 0,
+      "initial_tuple": [
+        1,
+        2,
+        7,
+        8,
+        11,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225014,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225014,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225014,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225014,
+        0
+      ],
+      "instance_sha256": "d7688441a22595281547a77e34b25cc85f217f6a3ada76ca8fb3249eeae6a7d7",
+      "permutation_sha256": "a0933e1409e75f8e6e3b665161f05b19501c2f76a486241ce966bdcf6de2bbd6",
+      "key_fixed_permutation_sha256": "52274b380b669cf80fc3ca5e1294bad5f088e8b9265bdf2c635cc6520119d507",
+      "key_vector_sha256": "b81d6cd7ca15f4bf412ec20cf106aca698eea9fc8e07fd0a3f194826a7f35963",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.030308375000004162
+    },
+    {
+      "path_id": 261225014,
+      "repetition": 1,
+      "initial_tuple": [
+        6,
+        10,
+        9,
+        0,
+        4,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225014,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225014,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225014,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225014,
+        1
+      ],
+      "instance_sha256": "d7688441a22595281547a77e34b25cc85f217f6a3ada76ca8fb3249eeae6a7d7",
+      "permutation_sha256": "3fb33aec0f438526a667eb026f29ae33e2870ed4653d178110b3aa4d4c2bf618",
+      "key_fixed_permutation_sha256": "1e06491996124bdd6b437c3bc756016a9d131b67f70875a33832f3f03e6a2cf9",
+      "key_vector_sha256": "52ca40504efa4b3fe69ac8b59df670e4d56cd73b2cca6aa36199d8cb786d176e",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.022792375000108223
+    },
+    {
+      "path_id": 261225014,
+      "repetition": 2,
+      "initial_tuple": [
+        2,
+        8,
+        10,
+        5,
+        3,
+        4
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225014,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225014,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225014,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225014,
+        2
+      ],
+      "instance_sha256": "d7688441a22595281547a77e34b25cc85f217f6a3ada76ca8fb3249eeae6a7d7",
+      "permutation_sha256": "781d84cf896ed40e0907ebc98ed451c91389ae0955ed9efe1ac901b3c56d3a3e",
+      "key_fixed_permutation_sha256": "7517e5d7268f38ca7946fc71e409adda32c54064ae89d0272b99fb4e75f5ca8a",
+      "key_vector_sha256": "a39b816011f8290a21a7438fd4cccea3c3bd337c5b8135f6da67e3b3ca397a43",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.022082082999986596
+    },
+    {
+      "path_id": 261225014,
+      "repetition": 3,
+      "initial_tuple": [
+        1,
+        3,
+        6,
+        11,
+        8,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225014,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225014,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225014,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225014,
+        3
+      ],
+      "instance_sha256": "d7688441a22595281547a77e34b25cc85f217f6a3ada76ca8fb3249eeae6a7d7",
+      "permutation_sha256": "a9cc6450ab8003e27efd528234f95c942c4d0f8f5affe4a81cfb6dcf5eb82c74",
+      "key_fixed_permutation_sha256": "dc642aa9e17c1082b96fbe4463a2101cb2261c483547c6e5fc5733eb4c7bff23",
+      "key_vector_sha256": "da7d73d2e17c2c72b5069790a573dea760a42cda87f84e6a3865deb566016af7",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02357787500000086
+    },
+    {
+      "path_id": 261225015,
+      "repetition": 0,
+      "initial_tuple": [
+        10,
+        6,
+        3,
+        0,
+        7,
+        11
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225015,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225015,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225015,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225015,
+        0
+      ],
+      "instance_sha256": "8bd74e16a05b3201858e14684afaad335a768a34ff536fa8a948dff92a538ec4",
+      "permutation_sha256": "540170db1c462326b0744cff966830dbc4feccf76b09f9b73f08b496a696466b",
+      "key_fixed_permutation_sha256": "f52abe530bb51fa2dc3c347c769f2514768aae52640d8113304e65166f9821bd",
+      "key_vector_sha256": "d3688e2f8585e2b2f489e611862a9a2af43d879f9fce68669a672605113e87c0",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02420008300009613
+    },
+    {
+      "path_id": 261225015,
+      "repetition": 1,
+      "initial_tuple": [
+        4,
+        9,
+        11,
+        5,
+        8,
+        3
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225015,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225015,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225015,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225015,
+        1
+      ],
+      "instance_sha256": "8bd74e16a05b3201858e14684afaad335a768a34ff536fa8a948dff92a538ec4",
+      "permutation_sha256": "9d0fd52132c7eddf6b63b1992b142fc6b4634d39731a2a3df16af5b0ae9a182d",
+      "key_fixed_permutation_sha256": "b3621c47118c6074fa9bbd6136ad90b79b39d6bbc5b76baff40d6f309e5c2f34",
+      "key_vector_sha256": "6a196f88bf821e863c69bf5b0e99ccdcc81e06da22298611d4da5fecd6c7261b",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02606837500002257
+    },
+    {
+      "path_id": 261225015,
+      "repetition": 2,
+      "initial_tuple": [
+        8,
+        11,
+        10,
+        3,
+        6,
+        4
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225015,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225015,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225015,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225015,
+        2
+      ],
+      "instance_sha256": "8bd74e16a05b3201858e14684afaad335a768a34ff536fa8a948dff92a538ec4",
+      "permutation_sha256": "c10d4b435cebaf38c693647c10b002b964e2f31b1117eaeeec8d1c146861682a",
+      "key_fixed_permutation_sha256": "61df49532f91c654d11fdbb9dae037b84c954bde6ddd16b28d9142e4c91774f1",
+      "key_vector_sha256": "86aa9b5d5229b7df88a3217b9960a088a9882b5d504c5229dda0c20a22b8bcce",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025147415999981604
+    },
+    {
+      "path_id": 261225015,
+      "repetition": 3,
+      "initial_tuple": [
+        10,
+        4,
+        8,
+        11,
+        9,
+        1
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225015,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225015,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225015,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225015,
+        3
+      ],
+      "instance_sha256": "8bd74e16a05b3201858e14684afaad335a768a34ff536fa8a948dff92a538ec4",
+      "permutation_sha256": "b6001657056e31bf6683790112c1a3208e459159f7fd6bfeba05b81a500cabb6",
+      "key_fixed_permutation_sha256": "5bb03709b54b5da80bea473f6d3fad477d14096e11a192f0a6fcaa4f3483f09e",
+      "key_vector_sha256": "e345b2675048f460ac7407fe1068e47420beb083f4b3a28a877ebb334798e71e",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.030110500000091633
+    },
+    {
+      "path_id": 261225016,
+      "repetition": 0,
+      "initial_tuple": [
+        4,
+        5,
+        8,
+        7,
+        11,
+        1
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225016,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225016,
+        0
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225016,
+        0
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225016,
+        0
+      ],
+      "instance_sha256": "dff7b18deadd77964713cbb9dc967da0c9bf56ac49192e9076b0405776eb2704",
+      "permutation_sha256": "18931d322b66cac9bae6b212febbe5b796285a2c89b8eda56bbc1af14890adc8",
+      "key_fixed_permutation_sha256": "92b322daa589f1db3c1ceed706e9faae8cc4d5afada76dd910561f1c13aa569f",
+      "key_vector_sha256": "a1057bdabcacb2cf326047394c29a857db3ee4f4ff1a349202127ea8809df38b",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.029040165999958845
+    },
+    {
+      "path_id": 261225016,
+      "repetition": 1,
+      "initial_tuple": [
+        3,
+        5,
+        11,
+        8,
+        2,
+        6
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225016,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225016,
+        1
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225016,
+        1
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225016,
+        1
+      ],
+      "instance_sha256": "dff7b18deadd77964713cbb9dc967da0c9bf56ac49192e9076b0405776eb2704",
+      "permutation_sha256": "76298659c65ce8ca988d4cf6c6949144d1aa97e51e39af03661e735b9564cdf6",
+      "key_fixed_permutation_sha256": "04c8c75094af9e29f1936e9994979ae05ec0ce2257eb2da14bf93035ac66ce9a",
+      "key_vector_sha256": "ec916d6daf7306e824b2c94e97f7fba595ebb9c084753b5995179401540641ad",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.024883958999907918
+    },
+    {
+      "path_id": 261225016,
+      "repetition": 2,
+      "initial_tuple": [
+        3,
+        6,
+        4,
+        7,
+        11,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225016,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225016,
+        2
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225016,
+        2
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225016,
+        2
+      ],
+      "instance_sha256": "dff7b18deadd77964713cbb9dc967da0c9bf56ac49192e9076b0405776eb2704",
+      "permutation_sha256": "2237f1fe44e65cf93fd0e42208d15157e810d37410ac5fbecbd79f0a7833fb62",
+      "key_fixed_permutation_sha256": "d17cc3ecaa5e4ed2f754c540797806657633fad0718712f6a604b7cf599333f0",
+      "key_vector_sha256": "64993b2c883f2bb1a4714bd1389d68d9a97ed81ecb45ba596eb43337f40d2d70",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.025565916999994442
+    },
+    {
+      "path_id": 261225016,
+      "repetition": 3,
+      "initial_tuple": [
+        11,
+        3,
+        1,
+        8,
+        6,
+        10
+      ],
+      "path_seed_entropy": [
+        20261225,
+        101,
+        261225016,
+        0
+      ],
+      "start_seed_entropy": [
+        20261225,
+        102,
+        261225016,
+        3
+      ],
+      "permutation_seed_entropy": [
+        20261225,
+        103,
+        261225016,
+        3
+      ],
+      "key_tail_seed_entropy": [
+        20261225,
+        104,
+        261225016,
+        3
+      ],
+      "instance_sha256": "dff7b18deadd77964713cbb9dc967da0c9bf56ac49192e9076b0405776eb2704",
+      "permutation_sha256": "ce8c7c094d08c41dec94009ea24ed729dbba34bf392dda84c1f43be45ec1ee0f",
+      "key_fixed_permutation_sha256": "f4ad1f76a7b96a88fdc45cff44ac50de234ef07f9b59e3fd7a2ae4fa7d3b675c",
+      "key_vector_sha256": "cf752a4d28bb9a4b08af99822f64688bc854e2c2167cfcfe1b8ee7653a42b71b",
+      "permutation_bytes": 2661120,
+      "setup_seconds": 0.02556008400006249
+    }
+  ]
+}

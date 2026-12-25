@@ -1,0 +1,18 @@
+{
+  "study_namespace": 20260926,
+  "components": {
+    "scramble": 1101,
+    "objective": 1102,
+    "physical_initializer": 1103,
+    "optimizer": 1104
+  },
+  "stages": {"training": 0, "evaluation": 1},
+  "optimizer_ids": {"cma": 1, "de": 2, "pso": 3, "ils": 4},
+  "encoding_ids": {"block": 1, "lex": 2, "key": 3, "scramble": 4, "direct_ils": 0},
+  "configuration_ids": "zero-based index in the frozen candidate grid",
+  "n": 12,
+  "k": 6,
+  "rank_count": 665280,
+  "checkpoints": [1, 100, 500, 1000, 2000, 5000],
+  "protocol_sha256": "4c82af4f76032f1de2a3df8f321128534cdf2ed06d3003c65a61821f0fe3ef1e"
+}

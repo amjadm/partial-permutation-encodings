@@ -1,0 +1,12 @@
+{
+  "points": 61375,
+  "grid": 0,
+  "shear": 7360,
+  "hashes": {
+    "GEOMETRY_20261225.md": "f90f9120890930ba89a932652b4542ccdc03883f9964a206a08a4ee2a3be5a40",
+    "run.py": "d2a9cc7e63fd35caf694b4b09117893143dd00242bebf864bbe7abb5368ef2ee",
+    "study.py": "af8adbd17bb0d4b89cc1313f5812b5f9207d93ed4a36af36b2e580faefac2145",
+    "rank_order_study.py": "27c891cbf8024196ab7c3bb695def591e04a88f4967e2c7774370dcb7d6033c1"
+  },
+  "python": "3.12.16 (main, Dec  8 2026, 22:22:07) [Clang 23.1.3 ]"
+}

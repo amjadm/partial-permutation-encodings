@@ -1,0 +1,11 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "numpy": "2.5.3",
+  "cma": "4.4.4",
+  "protocol": "PILOT_V1.md",
+  "tuning_run_count": 432,
+  "pilot_run_count": 2430,
+  "elapsed_seconds": 147.461875915993,
+  "command": "PYTHONPATH=vendor:src <bundled-python> run_pilot.py --output <article-output>"
+}
